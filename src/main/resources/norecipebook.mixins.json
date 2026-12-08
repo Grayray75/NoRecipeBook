@@ -5,9 +5,6 @@
     "compatibilityLevel": "JAVA_25",
     "mixins": [],
     "client": [
-        "AbstractContainerScreenAccessor",
-        "AbstractRecipeBookScreenAccessor",
-        "ImageButtonAccessor",
         "GuiMixin",
         "RecipeBookComponentMixin",
         "ScreenMixin",

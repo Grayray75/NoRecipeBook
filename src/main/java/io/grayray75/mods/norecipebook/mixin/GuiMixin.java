@@ -14,14 +14,13 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 public abstract class GuiMixin {
 
     @Inject(method = "setScreen", at = @At("TAIL"))
-    private void setScreen(@Nullable Screen screen, CallbackInfo ci) {
-        if (screen instanceof AbstractRecipeBookScreen<?> recipeBookScreen) {
-            RecipeBookComponent<?> recipeBook = ((AbstractRecipeBookScreenAccessor) recipeBookScreen).getRecipeBook();
-            AbstractContainerScreenAccessor containerScreen = ((AbstractContainerScreenAccessor) screen);
+    private void closeRecipeBook(@Nullable Screen newScreen, CallbackInfo ci) {
+        if (newScreen instanceof AbstractRecipeBookScreen<?> recipeBookScreen) {
+            RecipeBookComponent<?> recipeBook = recipeBookScreen.recipeBookComponent;
 
             if (recipeBook.isVisible()) {
                 recipeBook.toggleVisibility();
-                containerScreen.setLeftPos(recipeBook.updateScreenPosition(screen.width, containerScreen.getImageWidth()));
+                recipeBookScreen.updateScreenPositions();
             }
         }
     }

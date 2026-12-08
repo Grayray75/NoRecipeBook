@@ -1,0 +1,4 @@
+classTweaker v1 official
+
+accessible class net/minecraft/client/gui/screens/inventory/AbstractRecipeBookScreen$RecipeBookToggleButton
+accessible field net/minecraft/client/gui/screens/inventory/AbstractRecipeBookScreen recipeBookComponent Lnet/minecraft/client/gui/screens/recipebook/RecipeBookComponent;

@@ -24,7 +24,7 @@ public abstract class RecipeBookComponentMixin<T extends RecipeBookMenu> {
         this.initialized = true;
     }
 
-    @Inject(method = "isVisible", at = @At("HEAD"), cancellable = true)
+    @Inject(method = "isActive", at = @At("HEAD"), cancellable = true)
     private void isOpen(CallbackInfoReturnable<Boolean> info) {
         if (!initialized || this.menu == null) {
             info.setReturnValue(false);
