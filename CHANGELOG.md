@@ -1,5 +1,9 @@
 # Changelog
 
+## v4.4
+
+* Update to Minecraft v26.4
+
 ## v4.3
 
 * Update to Minecraft v26.3

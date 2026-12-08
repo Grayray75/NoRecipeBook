@@ -21,7 +21,8 @@ You can download this mod from:
 
 | Minecraft version | Latest mod version | Support status            |
 | ----------------- | ------------------ | ------------------------- |
-| 26.3.x            | `4.3`              | :heavy_check_mark: Active |
+| 26.4.x            | `4.4`              | :heavy_check_mark: Active |
+| 26.3.x            | `4.3`              | :x: Obsolete              |
 | 26.2.x            | `4.2`              | :x: Obsolete              |
 | 26.1.x            | `4.1`              | :x: Obsolete              |
 | 1.21.2 - 1.21.11  | `3.12`             | :x: Obsolete              |
@@ -31,5 +32,3 @@ You can download this mod from:
 | 1.20.2            | `3.0`              | :x: Obsolete              |
 | 1.14.0 - 1.20.1   | `2.4`              | :x: Obsolete              |
 | 1.12.2, 1.13.2    | `2.4`              | :warning: Bug fixes only  |
-
-Starting with v3.0 this mod will only be developed for the latest Minecraft version and maybe some older legacy versions I still care about.
